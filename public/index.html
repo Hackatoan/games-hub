@@ -283,6 +283,14 @@
                   radial-gradient(ellipse at 75% 35%, #be185d 0%, transparent 45%);
     }
 
+    .card-art.slaybeast {
+      background: #0c0607;
+    }
+    .card-art.slaybeast::before {
+      background: radial-gradient(ellipse at 50% 60%, #7f1d1d 0%, transparent 55%),
+                  radial-gradient(ellipse at 80% 25%, #374151 0%, transparent 45%);
+    }
+
     .card-icon {
       position: relative;
       z-index: 1;
@@ -728,6 +736,38 @@
         </div>
       </div>
     </a>
+  </div>
+
+  <!-- ── Marco development ── -->
+  <div class="marco-section">
+    <p class="section-label" style="margin:2rem 0 1rem">Marco development</p>
+    <div class="games-grid">
+      <a class="game-card" href="https://marcogasca.itch.io/slay-the-beast" target="_blank" rel="noopener">
+        <div class="card-art slaybeast">
+          <img src="/card-slaybeast.svg" alt="Slay The Beast dark fantasy adventure game" class="card-img" />
+        </div>
+        <div class="card-body">
+          <div class="card-header">
+            <h2 class="card-title">Slay The Beast!</h2>
+            <span class="badge badge-solo">Solo</span>
+          </div>
+          <p class="card-desc">
+            Enter a dark fantasy world, uncover powers, and prepare yourself to face the beast. A browser adventure by Marco.
+          </p>
+          <div class="card-tags">
+            <span class="tag">Adventure</span>
+            <span class="tag">Dark fantasy</span>
+            <span class="tag">itch.io</span>
+          </div>
+          <div class="card-cta">
+            Play on itch.io
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M3 8h10M9 4l4 4-4 4"/>
+            </svg>
+          </div>
+        </div>
+      </a>
+    </div>
   </div>
 
   <section class="leaderboard-section">

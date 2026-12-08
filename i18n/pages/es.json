@@ -1,5 +1,7 @@
 {
   "segments": {
+    "\n            Enter a dark fantasy world, uncover powers, and prepare yourself to face the beast. A browser adventure by Marco.\n          ": "\n            Entra en un mundo de fantasía oscura, descubre poderes y prepárate para enfrentarte a la bestia. Una aventura de navegador por Marco.\n          ",
+    "\n            Play on itch.io\n            ": "\n            Jugar en itch.io\n            ",
     "\n          3D FPV drone racing in your browser. Replay-verified time trials, online races, PvP arenas, hourly tournaments and a community map editor.\n        ": "\n          Carreras de drones FPV 3D en tu navegador. Contrarreloj con repeticiones verificadas, carreras en línea, arenas JcJ, torneos por hora y un editor de mapas de la comunidad.\n        ",
     "\n          A Cards Against Humanity-style party game for terrible people. Everyone votes each round — no czar, no mercy. Custom cards, wild cards, and community packs.\n        ": "\n          Un juego de fiesta estilo Cards Against Humanity para gente terrible. Todos votan en cada ronda: sin zar, sin piedad. Cartas personalizadas, comodines y paquetes de la comunidad.\n        ",
     "\n          An infinite minesweeper grid that never ends. Reveal as much of the board as you dare — the world expands in every direction.\n        ": "\n          Una cuadrícula de Buscaminas infinita que nunca termina. Revela tanto del tablero como te atrevas; el mundo se expande en todas direcciones.\n        ",
@@ -16,6 +18,7 @@
     "1v1 Minesweeper": "1v1 Minesweeper",
     "2-player": "2 jugadores",
     "3D": "3D",
+    "Adventure": "Aventura",
     "All games (overall)": "Todos los juegos (general)",
     "All of Hackatoa's free browser games in one place. Play 1v1 Minesweeper, Battleship, Tic-Tac-Toe, Sys32 Roulette, Drone Racer, and more. No download needed.": "Todos los juegos de navegador gratuitos de Hackatoa en un solo lugar. Juega a 1v1 Minesweeper, Battleship, Tic-Tac-Toe, Sys32 Roulette, Drone Racer y más. No requiere descargas.",
     "All of Hackatoa's free browser games in one place. Play 1v1 Minesweeper, Battleship, Tic-Tac-Toe, Sys32 Roulette, and more. No download needed.": "Todos los juegos de navegador gratuitos de Hackatoa en un solo lugar. Juega a 1v1 Minesweeper, Battleship, Tic-Tac-Toe, Sys32 Roulette y más. Sin descargas necesarias.",
@@ -26,6 +29,7 @@
     "Classic": "Clásico",
     "Custom Cards": "Cartas personalizadas",
     "D": "E",
+    "Dark fantasy": "Fantasía oscura",
     "Drone Racer": "Drone Racer",
     "Drone Racer 3D FPV drone racing game": "Juego de carreras de drones FPV 3D Drone Racer",
     "Free games by Hackatoa — no sign-up required": "Juegos gratis por Hackatoa — sin registro necesario",
@@ -42,6 +46,7 @@
     "Leaderboard": "Tabla de clasificación",
     "Leaderboard scope": "Alcance de la tabla de clasificación",
     "Loading…": "Cargando…",
+    "Marco development": "Desarrollo de Marco",
     "Minesweeper": "Buscaminas",
     "Minigame Battler": "Batalla de minijuegos",
     "Minigames": "Minijuegos",
@@ -51,6 +56,8 @@
     "Racing": "Carreras",
     "Real-time": "Tiempo real",
     "Report an issue": "Report an issue",
+    "Slay The Beast dark fantasy adventure game": "Juego de aventura de fantasía oscura Slay The Beast",
+    "Slay The Beast!": "¡Slay The Beast!",
     "Solo": "Individual",
     "Solo + Multi": "Solo + Multi",
     "Strategy": "Estrategia",
@@ -60,6 +67,7 @@
     "Voting": "Votación",
     "W": "G",
     "Web Games": "Juegos Web",
+    "itch.io": "itch.io",
     "☕ Buy me a coffee": "☕ Invítame a un café",
     "🏆 Leaderboard": "🏆 Tabla de clasificación"
   },

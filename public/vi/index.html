@@ -283,6 +283,14 @@
                   radial-gradient(ellipse at 75% 35%, #be185d 0%, transparent 45%);
     }
 
+    .card-art.slaybeast {
+      background: #0c0607;
+    }
+    .card-art.slaybeast::before {
+      background: radial-gradient(ellipse at 50% 60%, #7f1d1d 0%, transparent 55%),
+                  radial-gradient(ellipse at 80% 25%, #374151 0%, transparent 45%);
+    }
+
     .card-icon {
       position: relative;
       z-index: 1;
@@ -730,6 +738,38 @@
     </a>
   </div>
 
+  <!-- ── Marco development ── -->
+  <div class="marco-section">
+    <p class="section-label" style="margin:2rem 0 1rem">Quá trình phát triển của Marco</p>
+    <div class="games-grid">
+      <a class="game-card" href="https://marcogasca.itch.io/slay-the-beast" target="_blank" rel="noopener">
+        <div class="card-art slaybeast">
+          <img src="/card-slaybeast.svg" alt="Trò chơi phiêu lưu kỳ ảo đen tối Slay The Beast" class="card-img" />
+        </div>
+        <div class="card-body">
+          <div class="card-header">
+            <h2 class="card-title">Slay The Beast!</h2>
+            <span class="badge badge-solo">Đơn người chơi</span>
+          </div>
+          <p class="card-desc">
+            Bước vào thế giới kỳ ảo đen tối, khám phá các sức mạnh và chuẩn bị đối mặt với quái thú. Một tựa game phiêu lưu trên trình duyệt bởi Marco.
+          </p>
+          <div class="card-tags">
+            <span class="tag">Phiêu lưu</span>
+            <span class="tag">Kỳ ảo đen tối</span>
+            <span class="tag">itch.io</span>
+          </div>
+          <div class="card-cta">
+            Chơi trên itch.io
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M3 8h10M9 4l4 4-4 4"/>
+            </svg>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+
   <section class="leaderboard-section">
     <div class="lb-head">
       <h2>🏆 Bảng xếp hạng</h2>
@@ -845,7 +885,7 @@
           const d = doc.data();
           const mine = me && d.name === me;
           const date = d.date && d.date.toDate ? d.date.toDate().toLocaleDateString() : '';
-          return `<tr class="${mine ? 'lb-me' : ''}"><td>${i + 1}</td><td>${esc(d.name)}</td><td>${d.score}</td><td>${esc(date)}</td></tr>`;
+          return `<tr class="${mine ? 'lb-me' : ''}"><td>${i + 1}</td><td>${esc(d.name)}</td><td>${esc(d.score)}</td><td>${esc(date)}</td></tr>`;
         }).join('');
       } catch {
         body.innerHTML = '<tr><td colspan="4">Leaderboard unavailable.</td></tr>';
@@ -867,7 +907,7 @@
         body.innerHTML = players.map((p, i) => {
           const extra = g ? p.games_played : (p.games ?? p.games_played);
           const mine = me && p.player === me;
-          return `<tr class="${mine ? 'lb-me' : ''}"><td>${i + 1}</td><td>${esc(p.player)}</td><td>${p.wins}</td><td>${p.losses}</td><td>${p.draws}</td><td>${extra}</td></tr>`;
+          return `<tr class="${mine ? 'lb-me' : ''}"><td>${i + 1}</td><td>${esc(p.player)}</td><td>${esc(p.wins)}</td><td>${esc(p.losses)}</td><td>${esc(p.draws)}</td><td>${esc(extra)}</td></tr>`;
         }).join('');
       } catch {
         body.innerHTML = '<tr><td colspan="6">Leaderboard unavailable.</td></tr>';
